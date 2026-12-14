@@ -1,1 +1,1 @@
-token = "YOUR_BOT_TOKEN_HERE" # токен для бота
+token = "9156383274:AAFa7TbEvjpKbilBVE73gWWXPJI4fEcNzAk" # токен для бота
